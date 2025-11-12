@@ -1,0 +1,29 @@
+﻿  MyForm.cpp
+  MyForm1.cpp
+D:\Практичні\Zavd_3_lz14\MyForm1.h(230,27): error C2059: syntax error: 'string'
+  (compiling source file 'MyForm.cpp')
+  
+D:\Практичні\Zavd_3_lz14\MyForm1.h(230,22): error C3254: 'Zavd3lz14::MyForm1': class contains explicit override 'Show' but does not derive from an interface that contains the function declaration
+  (compiling source file 'MyForm.cpp')
+  
+D:\Практичні\Zavd_3_lz14\MyForm1.h(230,22): error C2838: 'Show': illegal qualified name in member declaration
+  (compiling source file 'MyForm.cpp')
+  
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(5,17): error C2871: 'Zavd_3_lz14': a namespace with this name does not exist
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(8,5): error C2653: 'Application': is not a class or namespace name
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(8,18): error C3861: 'EnableVisualStyles': identifier not found
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(9,5): error C2653: 'Application': is not a class or namespace name
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(9,18): error C3861: 'SetCompatibleTextRenderingDefault': identifier not found
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(10,5): error C2653: 'Application': is not a class or namespace name
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(10,28): error C2061: syntax error: identifier 'MyForm'
+D:\Практичні\Zavd_3_lz14\MyForm.cpp(10,18): error C3861: 'Run': identifier not found
+D:\Практичні\Zavd_3_lz14\MyForm1.h(230,27): error C2059: syntax error: 'string'
+  (compiling source file 'MyForm1.cpp')
+  
+D:\Практичні\Zavd_3_lz14\MyForm1.h(230,22): error C3254: 'Zavd3lz14::MyForm1': class contains explicit override 'Show' but does not derive from an interface that contains the function declaration
+  (compiling source file 'MyForm1.cpp')
+  
+D:\Практичні\Zavd_3_lz14\MyForm1.h(230,22): error C2838: 'Show': illegal qualified name in member declaration
+  (compiling source file 'MyForm1.cpp')
+  
+  Generating Code...
